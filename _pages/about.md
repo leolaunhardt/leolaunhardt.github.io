@@ -38,7 +38,7 @@ Language models can write, code and argue, yet they still struggle to know when 
 
 At the same time, AI systems increasingly interact with each other. In these multi-agent settings, uncertainty quantification is still wide open: how do you evaluate something that depends on the decisions of others? Coming from game theory, I find that question fascinating.
 
-<p class="about-cta">I'm currently looking for <strong>PhD positions</strong> and <strong>research internships</strong> in probabilistic machine learning and uncertainty quantification.</p>
+<p class="about-cta">I'm currently looking for <strong>PhD positions</strong> and <strong>internships</strong> in probabilistic machine learning and uncertainty quantification.</p>
 
 ### Research interests
 
