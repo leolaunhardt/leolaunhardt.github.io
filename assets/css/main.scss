@@ -42,21 +42,26 @@ body > .container[role="main"] {
 footer {
   flex-shrink: 0;
 }
-// ---- Eigener Look ----
+// ---- Eigener Look: Prata + Jost ----
 :root {
-  --global-bg-color: #f2f7fc;        // leichtes Hellblau (Alternativen: #eef5fb kühler, #f5f9fd noch dezenter)
+  --global-bg-color: #f2f7fc;
   --global-card-bg-color: #f2f7fc;
-  --global-theme-color: #1f5f99;     // Links & Akzente: ruhiges Dunkelblau statt Standard-Blau
+  --global-theme-color: #1f5f99;
   --global-hover-color: #1f5f99;
 }
 
 body {
-  font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
+  font-family: "Jost", sans-serif;
   font-weight: 400;
+  font-size: 1.05rem;
   line-height: 1.65;
 }
 
-h1, h2, h3, .post-title, .navbar-brand.title {
-  font-family: "Source Serif 4", Georgia, serif;
+h1, h2, h3, h4, .post-title, .navbar-brand.title {
+  font-family: "Prata", Georgia, serif;
+  font-weight: 400;
+}
+
+strong, b {
   font-weight: 600;
 }
