@@ -10,7 +10,7 @@ math: true
 
 ## Theses
 
-**A Bigger and Cheaper Lunch: Proposing DoublePPI and Guarded Tuning in Finite-Sample Prediction-Powered Inference**<br>
+**[A Bigger and Cheaper Lunch: Proposing DoublePPI and Guarded Tuning in Finite-Sample Prediction-Powered Inference](/assets/pdf/msc_thesis.pdf){:target="_blank"}**<br>
 MSc thesis, Department of Statistics, University of Oxford, 2026<br>
 Supervisor: Prof. François Caron
 
