@@ -12,7 +12,7 @@ math: true
 
 **[A Bigger and Cheaper Lunch: Proposing DoublePPI and Guarded Tuning in Finite-Sample Prediction-Powered Inference](/assets/pdf/Master%27s%20Thesis%20Leo%20Launhardt.pdf){:target="_blank"}**<br>
 MSc thesis, Department of Statistics, University of Oxford, 2026<br>
-Supervisor: Prof. François Caron
+Supervisor: Prof. François Caron · [Blog post](/blog/msc-thesis/)
 
 **A Model of “Kuhhandel”: All-Pay and Richman Dynamics in a Two-Person Zero-Sum Game**<br>
 BSc thesis, Department of Economics, University of Mannheim, 2025<br>
