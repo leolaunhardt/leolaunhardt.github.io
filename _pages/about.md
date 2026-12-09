@@ -40,8 +40,6 @@ At the same time, AI systems increasingly interact with each other. In these mul
 
 <p class="about-cta">I'm currently looking for <strong>PhD positions</strong> and <strong>research internships</strong> in probabilistic machine learning and uncertainty quantification.</p>
 
-Beyond research, I'm known for doing far too many things on the side. Right now that mainly means my podcast [*Leo et al.*](https://www.youtube.com/@leo.et.al.podcast){:target="_blank"} and my never-ending music project, currently trying to bring all of it together on a loop station. Along the way I worked at the **German Council of Economic Experts** and helped found the [**German-British Conference**](https://www.germanbritishconference.com){:target="_blank"}. I grew up in a small village, and nature is still where I recharge best.
-
 ### Research interests
 
 - **Uncertainty quantification:** towards trustworthy AI, through prediction-powered inference, conformal prediction and anytime-valid inference.
@@ -55,3 +53,5 @@ Beyond research, I'm known for doing far too many things on the side. Right now 
   <li><strong>University of Mannheim</strong>: BSc Economics, with distinction (2021–2025)</li>
   <li><strong>Toulouse School of Economics</strong>: exchange semester, incl. graduate course in game theory</li>
 </ul>
+
+Beyond research, I'm known for doing far too many things on the side. Right now that mainly means my podcast [*Leo et al.*](https://www.youtube.com/@leo.et.al.podcast){:target="_blank"} and my never-ending music project, currently trying to bring all of it together on a loop station. Along the way I worked at the **German Council of Economic Experts** and helped found the [**German-British Conference**](https://www.germanbritishconference.com){:target="_blank"}. I grew up in a small village, and nature is still where I recharge best.
