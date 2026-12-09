@@ -27,14 +27,30 @@ links:
   .post li { margin-bottom: 0.8rem; }
 </style>
 
-Hi, I'm Leo. I hold an **MSc in Statistical Science** from the **University of Oxford** and a **BSc in Economics** from the **University of Mannheim**, both with distinction, including an exchange semester at the **Toulouse School of Economics**.
+<style>
+  .post li { margin-bottom: 0.8rem; }
+  .about-main h3 { font-size: 1.3rem; margin-top: 2.2rem; margin-bottom: 0.9rem; }
+  .about-edu li { margin-bottom: 0.35rem; }
+</style>
 
-Beyond academia, I bring experience from the **German Council of Economic Experts**. I'm also strongly involved in voluntary work, for example as a founding team member of the new [**German-British Conference**](https://www.germanbritishconference.com), which brings together voices from both countries to discuss AI policy.
+Language models can write, code and argue, yet they still struggle to know when they are wrong. I believe this is where much of the untapped potential of modern AI lies: in reasoning carefully and in judging its own uncertainty. Metis Reasoning's position paper [*The Age of Reasoning*](https://metisreasoning.ai/whitepaper/the-age-of-reasoning-2026-10.pdf){:target="_blank"} made that case very convincingly for me. And in high-stakes fields like medicine or law, an AI that cannot tell how sure it is should not be making decisions at all.
 
-I'm currently looking for **PhD positions** and **internships** in probabilistic machine learning.
+At the same time, AI systems increasingly interact with each other. In these multi-agent settings, uncertainty quantification is still wide open: how do you evaluate something that depends on the decisions of others? Coming from game theory, I find that question fascinating.
+
+I'm currently looking for **PhD positions** and **research internships** in probabilistic machine learning and uncertainty quantification.
+
+Beyond research, I'm known for doing far too many things on the side. Right now that mainly means my podcast [*Leo et al.*](https://www.youtube.com/@leo.et.al.podcast){:target="_blank"} and my never-ending music project, currently trying to bring all of it together on a loop station. Along the way I worked at the **German Council of Economic Experts** and helped found the [**German-British Conference**](https://www.germanbritishconference.com){:target="_blank"}. I grew up in a small village, and nature is still where I recharge best.
 
 ### Research interests
 
-- **Trustworthy machine learning and uncertainty quantification:** Making statistically valid inference possible when ML predictions are used in place of scarce labels, and improving the power and efficiency of prediction-powered inference (PPI) in finite samples.
-- **Bayesian methods for data-scarce settings:** Using prior knowledge and Bayes-assisted procedures to get reliable uncertainty estimates when labelled data are expensive or limited.
-- **Game theory meets machine learning:** Combining my background in game theory with modern ML methods, currently by exploring multi-agent reinforcement learning and strategic interaction between learning agents.
+- **Uncertainty quantification:** towards trustworthy AI, through prediction-powered inference, conformal prediction and anytime-valid inference.
+- **Bayesian methods and Bayesian deep learning:** quantifying parameter uncertainty instead of relying on point predictions, and making it efficient in risky, data-scarce settings, e.g. with frequentist-assisted-by-Bayes (FAB) methods.
+- **Multi-agent settings:** AI agents increasingly act with and against each other, which makes evaluation particularly hard, and a natural place for my game-theory background.
+
+### Education
+
+<ul class="about-edu">
+  <li><strong>University of Oxford</strong>: MSc Statistical Science, Distinction (2025–2026)</li>
+  <li><strong>University of Mannheim</strong>: BSc Economics, with distinction (2021–2025)</li>
+  <li><strong>Toulouse School of Economics</strong>: exchange semester, incl. graduate course in game theory</li>
+</ul>
