@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: MSc Statistical Science, University of Oxford
+subtitle: "MSc Statistical Science<br>University of Oxford"
 math: true
 profile:
   image: prof_pic.png
