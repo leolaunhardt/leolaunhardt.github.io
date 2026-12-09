@@ -10,12 +10,12 @@ math: true
 
 ## Theses
 
-**[A Bigger and Cheaper Lunch: Proposing DoublePPI and Guarded Tuning in Finite-Sample Prediction-Powered Inference](/assets/pdf/Master%27s%20Thesis%20Leo%20Launhardt.pdf){:target="_blank"}**<br>
-MSc thesis, Department of Statistics, University of Oxford, 2026<br>
+**[A Bigger and Cheaper Lunch: Proposing DoublePPI and Guarded Tuning in Finite-Sample Prediction-Powered Inference](/assets/pdf/msc_thesis.pdf){:target="_blank"}**<br>
+MSc thesis, Department of Statistics, University of Oxford, 2026 · Distinction (77/100)<br>
 Supervisor: Prof. François Caron · [Blog post](/blog/msc-thesis/)
 
-**A Model of “Kuhhandel”: All-Pay and Richman Dynamics in a Two-Person Zero-Sum Game**<br>
-BSc thesis, Department of Economics, University of Mannheim, 2025<br>
+**[A Model of “Kuhhandel”: All-Pay and Richman Dynamics in a Two-Person Zero-Sum Game](/assets/pdf/bsc_thesis.pdf){:target="_blank"}**<br>
+BSc thesis, Department of Economics, University of Mannheim, 2025 · Grade 1.0 (highest possible)<br>
 Supervisor: Prof. Dr. Thomas Tröger
 
 ## Research Assistance
