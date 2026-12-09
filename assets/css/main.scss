@@ -44,10 +44,17 @@ footer {
 }
 // ---- Eigener Look: Prata + Jost ----
 :root {
-  --global-bg-color: #f2f7fc;
-  --global-card-bg-color: #f2f7fc;
-  --global-theme-color: #1f5f99;
-  --global-hover-color: #1f5f99;
+  --global-bg-color: #faf7f0;
+  --global-card-bg-color: #faf7f0;
+  --global-text-color: #141414;
+  --global-theme-color: #1f4f7a;
+  --global-hover-color: #1f4f7a;
+}
+
+// Vorname "Leo" nicht künstlich fett machen
+.post-title .font-weight-bold,
+.navbar-brand .font-weight-bold {
+  font-weight: 500 !important;
 }
 
 body {
