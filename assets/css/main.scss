@@ -72,3 +72,40 @@ h1, h2, h3, h4, .post-title, .navbar-brand.title {
 strong, b {
   font-weight: 600;
 }
+
+// ---- Startseite: Foto + Links links, Text rechts ----
+.about-grid {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+.about-side {
+  position: sticky;
+  top: 5rem;
+
+  .about-photo { width: 100%; margin-bottom: 1.1rem; }
+  .about-name { font-size: 2rem; line-height: 1.15; margin: 0 0 0.35rem; }
+  .about-status { color: var(--global-text-color-light); margin: 0 0 1.2rem; line-height: 1.4; }
+}
+
+.about-side .about-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li { margin: 0 0 0.45rem; }
+  a { color: var(--global-text-color); text-decoration: none; }
+  a:hover { color: var(--global-theme-color); }
+  i { width: 1.3em; text-align: center; margin-right: 0.35rem; color: var(--global-theme-color); }
+}
+
+@media (max-width: 767px) {
+  .about-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .about-side { position: static; }
+  .about-side .about-photo { max-width: 160px; }
+  .about-side .about-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+  .about-side .about-links li { margin: 0; }
+}
