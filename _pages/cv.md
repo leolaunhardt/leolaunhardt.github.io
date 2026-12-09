@@ -1,14 +1,10 @@
 ---
 layout: page
-title: "CV"
+title: CV
 permalink: /cv/
-author_profile: true
-redirect_from:
-  - /resume
 nav: true
-social: true
+nav_link: /assets/pdf/cv.pdf
+nav_new_tab: true
 ---
 
-<iframe src="../assets/pdf/cv.pdf" width="100%" height="1200" frameborder="no" border="0" marginwidth="0" marginheight="0"></iframe>
-
-My [linkedin profile](https://www.linkedin.com/) is updated more regularly. 
+<meta http-equiv="refresh" content="0; url=/assets/pdf/cv.pdf">
