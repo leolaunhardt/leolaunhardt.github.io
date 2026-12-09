@@ -3,15 +3,25 @@ layout: about
 title: About
 permalink: /
 subtitle: MSc Statistical Science, University of Oxford
-social: true
 math: true
 profile:
-  align: right
   image: prof_pic.png
-  image_circular: false
-  more_info: >
-    <p><a href="mailto:leo.launhardt@gmx.de">leo.launhardt@gmx.de</a></p>
-selected_papers: false   # auf true setzen, sobald du Paper in _bibliography/papers.bib hast
+links:
+  - label: Email
+    icon: fa-solid fa-envelope
+    url: email
+  - label: CV
+    icon: fa-solid fa-file-lines
+    url: /assets/pdf/cv.pdf
+  - label: LinkedIn
+    icon: fa-brands fa-linkedin
+    url: https://www.linkedin.com/in/leo-launhardt
+  - label: GitHub
+    icon: fa-brands fa-github
+    url: https://github.com/leolaunhardt
+  - label: Podcast "Leo et al."
+    icon: fa-brands fa-youtube
+    url: https://www.youtube.com/@leo.et.al.podcast
 ---
 <style>
   .post li { margin-bottom: 0.8rem; }
